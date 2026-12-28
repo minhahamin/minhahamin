@@ -64,14 +64,6 @@ LLM · RAG · AI Agent로 실제로 동작하는 서비스를 만듭니다.
 - **주요 기능:** 위성 GIS 관제 대시보드, 보호구 지급 관리, 위험성 평가, RBAC 권한 관리
 - **Stack:** Next.js · React · Node.js · Express · PostgreSQL · REST API · JWT
 
-## 📈 Impact
-
-| 프로젝트 | 성과 | 해결 방법 |
-|---|---|---|
-| MES | ⚡ 대용량 생산 이력 조회 **5.2s → 0.28s** (95%↓) | 복합 인덱스, N+1 제거, 서버 페이징 |
-| MES | 🚀 대시보드 로딩 **3.5s → 0.8s** (77%↓) | `Promise.all` 병렬 호출 |
-| MES | 🔒 LOT 번호 중복 **0건** | DB 시퀀스 + UNIQUE 인덱스 + 재시도로 Race Condition 해결 |
-| SafeWith | 🔑 점검 일지 작성 중 세션 단절 **0건** | Axios Interceptor로 401 감지 후 Refresh Token 자동 재발급 |
 
 ## 🛠 Tech Stack
 
